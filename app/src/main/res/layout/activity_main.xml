@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fundo_degrade"
+    tools:context=".MainActivity">
+    <TextView
+        android:id="@+id/txv_dig1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Digite o 1º valor:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"/>
+
+    <EditText
+        android:id="@+id/edt_num1"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:autofillHints="20"
+        android:inputType="number"
+        app:layout_constraintBaseline_toBaselineOf="@id/txv_dig1"
+        app:layout_constraintStart_toEndOf="@id/txv_dig1" />
+
+    <TextView
+        android:id="@+id/txv_dig2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Digite o 2º valor:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txv_dig1"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="24dp"/>
+
+    <EditText
+        android:id="@+id/edt_num2"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:autofillHints="40"
+        android:inputType="number"
+        app:layout_constraintBaseline_toBaselineOf="@id/txv_dig2"
+        app:layout_constraintStart_toEndOf="@id/txv_dig2" />
+
+    <TextView
+        android:id="@+id/txv_resultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="40dp"
+        android:text="Resultado:"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txv_dig2" />
+
+    <Button
+        android:id="@+id/btn_soma"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Somar"
+        app:layout_constraintTop_toBottomOf="@id/txv_resultado"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="32dp"/>
+
+    <Button
+        android:id="@+id/btn_subtrair"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="56dp"
+        android:text="Subtrair"
+        app:layout_constraintStart_toEndOf="@id/btn_soma"
+        app:layout_constraintTop_toTopOf="@id/btn_soma" />
+
+    <Button
+        android:id="@+id/btn_multiplicacao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Multiplicar"
+        app:layout_constraintTop_toBottomOf="@id/btn_soma"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="32dp"/>
+
+    <Button
+        android:id="@+id/btn_divisao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:text="Dividir"
+        app:layout_constraintStart_toEndOf="@id/btn_multiplicacao"
+        app:layout_constraintTop_toTopOf="@id/btn_multiplicacao" />
+
+    <Button
+        android:id="@+id/btn_lei"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="96dp"
+        android:layout_marginTop="16dp"
+        android:text="Lei de Ohm"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_multiplicacao" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
